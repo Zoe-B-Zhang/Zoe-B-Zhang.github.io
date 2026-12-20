@@ -1,0 +1,1 @@
+import{d as e}from"./index-C3xCYc19.js";import{t}from"./utils-BtRqtsxU.js";var n=e();function r({children:e,onTint:r=!1}){return(0,n.jsx)(`span`,{className:t(`rounded-full px-2.5 py-1 text-xs font-medium whitespace-nowrap text-tech-accent`,r?`bg-card`:`bg-tech`),children:e})}export{r as t};
